@@ -1,0 +1,14 @@
+node_modules
+dist
+.vercel
+.netlify
+*.local
+*.log
+npm-debug.log*
+.env
+.env.*
+.freebuff
+.vscode
+.idea
+.DS_Store
+Thumbs.db
